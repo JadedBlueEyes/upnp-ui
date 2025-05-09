@@ -11,4 +11,4 @@ pin-utils = "0.1.0"
 rupnp = "2.0.0"
 ssdp-client = "2.0.0"
 thiserror = "1.0.61"
-tokio = { version = "1.38.0", features = ["full"] }
+tokio = { version = "1.38.2", features = ["full"] }
